@@ -237,11 +237,11 @@ Back
         
       
 
- {showComments && <form onSubmit={submitComment} //form
+ {showComments && <form  onSubmit={submitComment} //form
           action=""
-          className="flex items-center gap-3 border-t border-gray-200 dark:border-gray-700 pt-3 px-2"
+          className="flex items-center gap-3 mb-30 border-t border-gray-200 dark:border-gray-700 pt-3 px-2"
           >
-          <Avatar src={storageService.getAvatar(userProfile?.profilePic)}/>
+          <div><Avatar src={storageService.getAvatar(userProfile?.profilePic)}/></div>
 
           <input
             value={commentText}
