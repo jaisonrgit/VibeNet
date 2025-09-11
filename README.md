@@ -21,3 +21,14 @@ Frontend: React.js, Tailwind CSS
 Backend & Auth: Appwrite
 
 Deployment: Vercel
+
+👨‍💻 Author
+
+R.Jaison
+
+
+💼 LinkedIn: https://www.linkedin.com/in/jaison-r-503168334/
+
+🅾 Instagram https://www.instagram.com/jaison.codes/
+
+🐙 GitHub: https://github.com/jaisonrgit
